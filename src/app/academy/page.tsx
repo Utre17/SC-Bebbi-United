@@ -17,11 +17,11 @@ export default function AcademyPage() {
         <section className="rounded-[1.75rem] border border-white/10 bg-[linear-gradient(135deg,rgba(6,78,59,1),rgba(2,17,11,0.98))] px-5 py-8 text-white shadow-[0_30px_90px_rgba(0,0,0,0.25)] sm:rounded-[2.3rem] sm:px-6 sm:py-10 md:px-10 md:py-14">
           <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#34d399]">Academy</p>
           <h1 className="mt-4 max-w-4xl text-3xl font-black tracking-tight sm:text-4xl md:text-6xl">
-            Nachwuchsfoerderung mit klarer Ausrichtung und echtem Entwicklungsfokus.
+            Nachwuchsförderung mit klarer Ausrichtung und echtem Entwicklungsfokus.
           </h1>
           <p className="mt-5 max-w-3xl text-[15px] leading-7 text-white/75 sm:mt-6 sm:text-base md:text-lg">
-            Die Academy steht fuer die sportliche und persoenliche Entwicklung junger Spielerinnen und Spieler.
-            Technik, Taktik und Mentalitaet werden bei uns als gemeinsamer Weg verstanden, nicht als einzelne Bausteine.
+            Die Academy steht für die sportliche und persönliche Entwicklung junger Spielerinnen und Spieler.
+            Technik, Taktik und Mentalität werden bei uns als gemeinsamer Weg verstanden, nicht als einzelne Bausteine.
           </p>
         </section>
 
@@ -49,7 +49,7 @@ export default function AcademyPage() {
             <SectionHeading
               eyebrow="Staff-Struktur"
               title="Vier Rollen, die den Bereich tragen."
-              description="Die Academy wird durch klare Verantwortlichkeiten getragen. Namen und Portraets werden ergaenzt, sobald die finalen Inhalte bestaetigt sind."
+              description="Die Academy wird durch klare Verantwortlichkeiten getragen. Namen und Porträts werden ergänzt, sobald die finalen Inhalte bestätigt sind."
             />
             <div className="mt-8 grid gap-5 sm:mt-10">
               {academyStaff.map((entry) => (
@@ -65,7 +65,7 @@ export default function AcademyPage() {
           <div className="rounded-[1.65rem] bg-[#064e3b] px-5 py-8 text-white shadow-[0_26px_90px_rgba(6,78,59,0.32)] sm:rounded-[2.2rem] sm:px-6 sm:py-10 md:px-10 md:py-14">
             <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#34d399]">Verbindung zu den Teams</p>
             <h2 className="mt-4 text-2xl font-black tracking-tight sm:text-3xl md:text-4xl">
-              Academy bedeutet nicht Theorie, sondern taegliche Arbeit im Training.
+              Academy bedeutet nicht Theorie, sondern tägliche Arbeit im Training.
             </h2>
             <p className="mt-5 text-sm leading-7 text-white/75">
               Die Academy soll sich in allen Teams wiederfinden: in der Trainingskultur, in der Haltung und in der Art,

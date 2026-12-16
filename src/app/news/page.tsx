@@ -20,7 +20,7 @@ export default function NewsPage() {
             Aktuelles aus dem Verein, klar und direkt gesammelt.
           </h1>
           <p className="mt-5 max-w-3xl text-[15px] leading-7 text-white/75 sm:mt-6 sm:text-base md:text-lg">
-            Auf dieser Seite sammeln wir Hinweise, Vereinsinfos und Unterlagen, die fuer Spielerinnen, Spieler,
+            Auf dieser Seite sammeln wir Hinweise, Vereinsinfos und Unterlagen, die für Spielerinnen, Spieler,
             Familien, Interessierte und Partner relevant sind.
           </p>
         </section>
@@ -29,7 +29,7 @@ export default function NewsPage() {
           <SectionHeading
             eyebrow="Aktuelles"
             title="Hinweise, Termine und wichtige Vereinsinfos."
-            description="Die News-Seite soll den aktuellen Vereinsstand sichtbar machen und einen klaren Einstieg fuer neue Interessierte schaffen."
+            description="Die News-Seite soll den aktuellen Vereinsstand sichtbar machen und einen klaren Einstieg für neue Interessierte schaffen."
           />
           <div className="mt-8 grid gap-6 sm:mt-10 sm:grid-cols-2 xl:grid-cols-3">
             {newsItems.map((item) => (
@@ -42,7 +42,7 @@ export default function NewsPage() {
           <SectionHeading
             eyebrow="Flyer & Downloads"
             title="Unterlagen und Hinweise an einem Ort."
-            description="Hier finden kuenftig Flyer, Uebersichten und weitere oeffentliche Unterlagen ihren festen Platz."
+            description="Hier finden künftig Flyer, Übersichten und weitere öffentliche Unterlagen ihren festen Platz."
           />
           <div className="mt-8 grid gap-6 sm:mt-10 sm:grid-cols-2 xl:grid-cols-3">
             {flyerItems.map((item) => (

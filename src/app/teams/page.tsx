@@ -7,7 +7,7 @@ import { Icon } from "@/components/icon";
 export const metadata = buildMetadata({
   title: "Teams | SC Bebbi United",
   description:
-    "Aktive Teams von SC Bebbi United mit kurzer Einordnung und offiziellen FVNWS-Links fuer Spielplan und Resultate.",
+    "Aktive Teams von SC Bebbi United mit kurzer Einordnung und offiziellen FVNWS-Links für Spielplan und Resultate.",
   path: "/teams",
 });
 
@@ -21,7 +21,7 @@ export default function TeamsPage() {
             Unsere aktiven Teams auf einen Blick.
           </h1>
           <p className="mt-5 max-w-3xl text-[15px] leading-7 text-white/75 sm:mt-6 sm:text-base md:text-lg">
-            Hier findest du die wichtigsten Informationen zu den aktuellen Kategorien von SC Bebbi United. Fuer
+            Hier findest du die wichtigsten Informationen zu den aktuellen Kategorien von SC Bebbi United. Für
             Spielplan, Resultate und Matchdetails gelangst du von jedem Team direkt zum offiziellen FVNWS-Eintrag.
           </p>
           <a

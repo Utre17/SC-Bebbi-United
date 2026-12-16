@@ -80,10 +80,10 @@ export const teams: Team[] = [
     ageGroup: "Academy",
     status: "Aktiv",
     summary:
-      "Im FF-17 steht der naechste Entwicklungsschritt im Vordergrund. Das Team arbeitet an Tempo, Spielverstaendnis und einem klaren Auftreten auf dem Platz.",
+      "Im FF-17 steht der nächste Entwicklungsschritt im Vordergrund. Das Team arbeitet an Tempo, Spielverständnis und einem klaren Auftreten auf dem Platz.",
     trainer: "Trainerteam auf Anfrage",
     training: "Trainingszeiten nach Absprache",
-    focus: "Technik, Intensitaet, Verantwortung im Team",
+    focus: "Technik, Intensität, Verantwortung im Team",
     officialUrl: "https://matchcenter.fvnws.ch/default.aspx?a=pt&lng=1&ls=25808&oid=8&sg=70260&t=79287&v=1827266",
   },
   {
@@ -92,10 +92,10 @@ export const teams: Team[] = [
     ageGroup: "Academy",
     status: "Aktiv",
     summary:
-      "Die FF-14 verbindet Freude am Spiel mit sauberer Ausbildung. Grundlagen, Orientierung und erste klare Teamablaeufe werden hier gezielt aufgebaut.",
+      "Die FF-14 verbindet Freude am Spiel mit sauberer Ausbildung. Grundlagen, Orientierung und erste klare Teamabläufe werden hier gezielt aufgebaut.",
     trainer: "Trainerteam auf Anfrage",
     training: "Trainingszeiten nach Absprache",
-    focus: "Ballgefuehl, Orientierung, Mut im Spiel",
+    focus: "Ballgefühl, Orientierung, Mut im Spiel",
     officialUrl: "https://matchcenter.fvnws.ch/default.aspx?a=pt&lng=1&ls=25810&oid=8&sg=70263&t=79298&v=1827266",
   },
   {
@@ -117,19 +117,19 @@ export const clubMatchcenterUrl =
 
 export const academyPillars: AcademyPillar[] = [
   {
-    title: "Technische Foerderung",
+    title: "Technische Förderung",
     description:
-      "Saubere Grundlagen, Ballkontrolle und sichere technische Ablaeufe werden altersgerecht aufgebaut und gefestigt.",
+      "Saubere Grundlagen, Ballkontrolle und sichere technische Abläufe werden altersgerecht aufgebaut und gefestigt.",
   },
   {
-    title: "Taktisches Verstaendnis",
+    title: "Taktisches Verständnis",
     description:
-      "Spielerinnen und Spieler lernen, Spielsituationen besser zu erkennen, Loesungen zu finden und Verantwortung im Team zu uebernehmen.",
+      "Spielerinnen und Spieler lernen, Spielsituationen besser zu erkennen, Lösungen zu finden und Verantwortung im Team zu übernehmen.",
   },
   {
-    title: "Mentale Staerke",
+    title: "Mentale Stärke",
     description:
-      "Respekt, Konzentration, Selbstvertrauen und Verlaesslichkeit gehoeren fuer den Verein genauso zur Ausbildung wie das Training auf dem Platz.",
+      "Respekt, Konzentration, Selbstvertrauen und Verlässlichkeit gehören für den Verein genauso zur Ausbildung wie das Training auf dem Platz.",
   },
 ];
 
@@ -137,22 +137,22 @@ export const academyStaff: AcademyStaff[] = [
   {
     role: "Academy-Leitung",
     name: "Name folgt",
-    note: "Verantwortlich fuer Ausrichtung, Entwicklung und die sportliche Linie der Academy.",
+    note: "Verantwortlich für Ausrichtung, Entwicklung und die sportliche Linie der Academy.",
   },
   {
     role: "Nachwuchskoordination",
     name: "Name folgt",
-    note: "Begleitet Teamplanung, Kommunikation und die Uebergaenge zwischen den Kategorien.",
+    note: "Begleitet Teamplanung, Kommunikation und die Übergänge zwischen den Kategorien.",
   },
   {
     role: "Technik & Taktik",
     name: "Name folgt",
-    note: "Unterstuetzt Trainingsinhalte, Methodik und die Entwicklung klarer Spielprinzipien.",
+    note: "Unterstützt Trainingsinhalte, Methodik und die Entwicklung klarer Spielprinzipien.",
   },
   {
     role: "Mentale Begleitung",
     name: "Name folgt",
-    note: "Foerdert Haltung, Selbstvertrauen und Teamkultur im Trainings- und Spielalltag.",
+    note: "Fördert Haltung, Selbstvertrauen und Teamkultur im Trainings- und Spielalltag.",
   },
 ];
 
@@ -161,7 +161,7 @@ export const newsItems: NewsItem[] = [
     title: "Probetraining anfragen",
     category: "Mitmachen",
     description:
-      "Interessierte Kinder, Jugendliche und Familien koennen sich direkt und unverbindlich beim Verein melden.",
+      "Interessierte Kinder, Jugendliche und Familien können sich direkt und unverbindlich beim Verein melden.",
     href: "/kontakt",
     cta: "Zur Anfrage",
   },
@@ -169,7 +169,7 @@ export const newsItems: NewsItem[] = [
     title: "Resultate und Spielberichte",
     category: "Matchcenter",
     description:
-      "Auf unserer Website findest du den Einstieg in den Spielplan. Offizielle Resultate, Tabellen und Matchdetails laufen ueber FVNWS.",
+      "Auf unserer Website findest du den Einstieg in den Spielplan. Offizielle Resultate, Tabellen und Matchdetails laufen über FVNWS.",
     href: "/teams",
     cta: "Zu den Teams",
   },
@@ -188,14 +188,14 @@ export const flyerItems: FlyerItem[] = [
     title: "Academy-Flyer",
     status: "In Vorbereitung",
     description:
-      "Ein kompakter Ueberblick zur Academy, zu den Schwerpunkten und zur Nachwuchsfoerderung wird hier veroeffentlicht.",
+      "Ein kompakter Überblick zur Academy, zu den Schwerpunkten und zur Nachwuchsförderung wird hier veröffentlicht.",
     cta: "Folgt bald",
   },
   {
     title: "Sponsoring-Unterlagen",
     status: "Auf Anfrage",
     description:
-      "Informationen zu Partnerformaten, Sichtbarkeit und moeglichen Paketen stellen wir aktuell direkt auf Anfrage zur Verfuegung.",
+      "Informationen zu Partnerformaten, Sichtbarkeit und möglichen Paketen stellen wir aktuell direkt auf Anfrage zur Verfügung.",
     href: "/kontakt",
     cta: "Kontakt aufnehmen",
   },
@@ -203,7 +203,7 @@ export const flyerItems: FlyerItem[] = [
     title: "Probetraining-Infos",
     status: "Aktiv",
     description:
-      "Anfragen fuer Probetrainings und allgemeine Fragen laufen aktuell direkt ueber die Kontaktseite.",
+      "Anfragen für Probetrainings und allgemeine Fragen laufen aktuell direkt über die Kontaktseite.",
     href: "/kontakt",
     cta: "Jetzt anfragen",
   },
@@ -213,17 +213,17 @@ export const sponsorSlots: SponsorSlot[] = [
   {
     title: "Lokale Sichtbarkeit",
     description:
-      "Praesenz auf der Website, in der Vereinskommunikation und in kuenftigen Clubunterlagen.",
+      "Präsenz auf der Website, in der Vereinskommunikation und in künftigen Clubunterlagen.",
   },
   {
-    title: "Nachwuchs foerdern",
+    title: "Nachwuchs fördern",
     description:
       "Partnerschaften sollen direkt zur Entwicklung der Academy und der aktiven Teams beitragen.",
   },
   {
-    title: "Platz fuer Ihr Logo",
+    title: "Platz für Ihr Logo",
     description:
-      "Die finale Sponsorendarstellung wird laufend ergaenzt, sobald Partner und Inhalte bestaetigt sind.",
+      "Die finale Sponsorendarstellung wird laufend ergänzt, sobald Partner und Inhalte bestätigt sind.",
   },
 ];
 
@@ -232,19 +232,19 @@ export const merchItems: MerchItem[] = [
     title: "Clubwear",
     category: "Textilien",
     description:
-      "Hoodies, Shirts und weitere Vereinsprodukte sollen kuenftig gesammelt und sauber praesentiert werden.",
+      "Hoodies, Shirts und weitere Vereinsprodukte sollen künftig gesammelt und sauber präsentiert werden.",
   },
   {
     title: "Training & Alltag",
-    category: "Ausruestung",
+    category: "Ausrüstung",
     description:
-      "Kleine Accessoires und praktisches Material koennen spaeter ueber einen internen oder externen Shopbereich ergaenzt werden.",
+      "Kleine Accessoires und praktisches Material können später über einen internen oder externen Shopbereich ergänzt werden.",
   },
   {
     title: "Fanartikel",
     category: "Gadgets",
     description:
-      "Fanartikel sind als naechster Schritt denkbar. Sortiment, Partner und Bestellablauf werden zuerst sauber festgelegt.",
+      "Fanartikel sind als nächster Schritt denkbar. Sortiment, Partner und Bestellablauf werden zuerst sauber festgelegt.",
   },
 ];
 
@@ -255,13 +255,13 @@ export const contactDetails = {
   facebook: "#",
   contacts: [
     { label: "Dino (Sportchef)", href: "tel:+41763230825", value: "076 323 08 25" },
-    { label: "Claudio (Praesident)", href: "tel:+41763965091", value: "076 396 50 91" },
+    { label: "Claudio (Präsident)", href: "tel:+41763965091", value: "076 396 50 91" },
   ],
   formEndpoint: "https://formspree.io/f/mjgrnbeq",
 };
 
 export const homeStats = [
   { label: "Aktive Teams", value: "3" },
-  { label: "Academy-Fokus", value: "Technik, Taktik, Mentalitaet" },
+  { label: "Academy-Fokus", value: "Technik, Taktik, Mentalität" },
   { label: "Offizielle Matchdetails", value: "FVNWS" },
 ];

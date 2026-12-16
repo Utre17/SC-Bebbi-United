@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/section-heading";
 export const metadata = buildMetadata({
   title: "Shop | SC Bebbi United",
   description:
-    "Oeffentlicher Einstieg fuer Clubwear, Gadgets und spaetere Merch-Angebote von SC Bebbi United.",
+    "Öffentlicher Einstieg für Clubwear, Gadgets und spätere Merch-Angebote von SC Bebbi United.",
   path: "/shop",
 });
 
@@ -18,7 +18,7 @@ export default function ShopPage() {
         <section className="rounded-[1.75rem] border border-white/10 bg-[linear-gradient(135deg,rgba(6,78,59,1),rgba(2,17,11,0.98))] px-5 py-8 text-white shadow-[0_30px_90px_rgba(0,0,0,0.25)] sm:rounded-[2.3rem] sm:px-6 sm:py-10 md:px-10 md:py-14">
           <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#34d399]">Shop</p>
           <h1 className="mt-4 max-w-4xl text-3xl font-black tracking-tight sm:text-4xl md:text-6xl">
-            Clubwear, Accessoires und erste Ideen fuer kuenftigen Merch.
+            Clubwear, Accessoires und erste Ideen für künftigen Merch.
           </h1>
           <p className="mt-5 max-w-3xl text-[15px] leading-7 text-white/75 sm:mt-6 sm:text-base md:text-lg">
             Der Shopbereich zeigt, in welche Richtung sich das Sortiment entwickeln kann. Bestell- und Zahlungslogik
@@ -30,7 +30,7 @@ export default function ShopPage() {
           <SectionHeading
             eyebrow="Merch-Vorschau"
             title="Sortimentsbereiche, bevor ein echter Shop live geht."
-            description="So bleibt der Auftritt glaubwuerdig und sauber, bis Sortiment, Partner und Zahlungsabwicklung definitiv festgelegt sind."
+            description="So bleibt der Auftritt glaubwürdig und sauber, bis Sortiment, Partner und Zahlungsabwicklung definitiv festgelegt sind."
           />
           <div className="mt-8 grid gap-6 sm:mt-10 sm:grid-cols-2 xl:grid-cols-3">
             {merchItems.map((item) => (
@@ -41,7 +41,7 @@ export default function ShopPage() {
             <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#10b981]">Hinweis</p>
             <h2 className="mt-4 text-xl font-black tracking-tight text-[#064e3b] sm:text-2xl">Noch kein Checkout, noch keine Live-Zahlung.</h2>
             <p className="mt-4 max-w-3xl text-sm leading-7 text-slate-600">
-              TWINT wurde als gewuenschte spaetere Zahlungsmethode genannt, ist in dieser Phase aber noch nicht eingebunden.
+              TWINT wurde als gewünschte spätere Zahlungsmethode genannt, ist in dieser Phase aber noch nicht eingebunden.
             </p>
             <Link
               href="/kontakt"

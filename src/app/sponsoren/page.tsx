@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/section-heading";
 export const metadata = buildMetadata({
   title: "Sponsoren | SC Bebbi United",
   description:
-    "Oeffentliche Sponsoren- und Partnerseite von SC Bebbi United.",
+    "Öffentliche Sponsoren- und Partnerseite von SC Bebbi United.",
   path: "/sponsoren",
 });
 
@@ -21,7 +21,7 @@ export default function SponsorsPage() {
             Partner, die den Verein und den Nachwuchs mittragen.
           </h1>
           <p className="mt-5 max-w-3xl text-[15px] leading-7 text-white/75 sm:mt-6 sm:text-base md:text-lg">
-            SC Bebbi United will mit Partnern zusammenarbeiten, die lokale Sichtbarkeit mit echter Unterstuetzung fuer
+            SC Bebbi United will mit Partnern zusammenarbeiten, die lokale Sichtbarkeit mit echter Unterstützung für
             die Entwicklung des Vereins verbinden.
           </p>
         </section>
@@ -30,7 +30,7 @@ export default function SponsorsPage() {
           <SectionHeading
             eyebrow="Wirkung"
             title="Was eine Partnerschaft auf dieser Website sichtbar machen soll."
-            description="Sichtbarkeit, lokale Verbundenheit und die Foerderung des Nachwuchses bilden den Rahmen der oeffentlichen Sponsorenseite."
+            description="Sichtbarkeit, lokale Verbundenheit und die Förderung des Nachwuchses bilden den Rahmen der öffentlichen Sponsorenseite."
             invert
           />
           <div className="mt-8 grid gap-6 sm:mt-10 sm:grid-cols-2 xl:grid-cols-3">
@@ -39,10 +39,10 @@ export default function SponsorsPage() {
             ))}
           </div>
           <div className="mt-8 rounded-[1.5rem] border border-white/10 bg-white/5 p-5 text-white sm:mt-10 sm:rounded-[2rem] sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#34d399]">Naechster Schritt</p>
-            <h2 className="mt-4 text-xl font-black tracking-tight sm:text-2xl">Sponsoring-Anfragen laufen aktuell direkt ueber den Kontaktbereich.</h2>
+            <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#34d399]">Nächster Schritt</p>
+            <h2 className="mt-4 text-xl font-black tracking-tight sm:text-2xl">Sponsoring-Anfragen laufen aktuell direkt über den Kontaktbereich.</h2>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-white/75">
-              Sobald Partner bestaetigt sind, kann diese Seite direkt mit Logos, Links und kurzen Profiltexten erweitert werden.
+              Sobald Partner bestätigt sind, kann diese Seite direkt mit Logos, Links und kurzen Profiltexten erweitert werden.
             </p>
             <Link
               href="/kontakt"

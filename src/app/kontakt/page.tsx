@@ -6,7 +6,7 @@ import { Icon } from "@/components/icon";
 export const metadata = buildMetadata({
   title: "Kontakt | SC Bebbi United",
   description:
-    "Kontaktseite von SC Bebbi United fuer Probetraining, allgemeine Fragen und Sponsoring-Anfragen.",
+    "Kontaktseite von SC Bebbi United für Probetraining, allgemeine Fragen und Sponsoring-Anfragen.",
   path: "/kontakt",
 });
 
@@ -20,7 +20,7 @@ export default function ContactPage() {
             Probetraining, Vereinsfragen und Sponsoring direkt anfragen.
           </h1>
           <p className="mt-5 max-w-3xl text-[15px] leading-7 text-white/75 sm:mt-6 sm:text-base md:text-lg">
-            Ob Probetraining, allgemeine Frage oder Sponsoring-Anliegen: ueber diese Seite erreichst du den Verein
+            Ob Probetraining, allgemeine Frage oder Sponsoring-Anliegen: über diese Seite erreichst du den Verein
             direkt und unkompliziert.
           </p>
         </section>
@@ -60,7 +60,7 @@ export default function ContactPage() {
           <div className="rounded-[1.65rem] bg-[#064e3b] px-5 py-8 shadow-[0_26px_90px_rgba(6,78,59,0.32)] sm:rounded-[2.2rem] sm:px-6 sm:py-10 md:px-10 md:py-14">
             <h2 className="text-2xl font-black tracking-tight text-white sm:text-3xl">Formular</h2>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-white/75">
-              Fuer Probetraining, allgemeine Fragen oder Sponsoring reicht eine kurze Nachricht. Wir melden uns so schnell wie moeglich.
+              Für Probetraining, allgemeine Fragen oder Sponsoring reicht eine kurze Nachricht. Wir melden uns so schnell wie möglich.
             </p>
             <div className="mt-8 rounded-[1.4rem] border border-white/10 bg-white/5 p-5 backdrop-blur-sm sm:rounded-[1.8rem] sm:p-6 md:p-8">
               <ContactForm variant="dark" />
