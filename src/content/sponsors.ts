@@ -27,7 +27,7 @@ export const sponsors = [
   {
     name: "Foto & Architektur + Design",
     description: "Dino Esposito",
-    logo: "/assets/images/sponsors/dino-logo-jersey.webp",
+    logo: "/assets/images/sponsors/dino-logo-restored.webp",
     href: "https://www.local.ch/de/d/oberwil-bl/4104/fotograf-fotoatelier/foto-architektur-design-E0qgkRvQADhIafU0z92hzA",
     linkLabel: "Firmenprofil",
     logoType: "wide",
