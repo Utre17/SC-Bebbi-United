@@ -1008,3 +1008,44 @@ body.menu-open {
     margin-top: 0.75rem;
   }
 }
+
+/* Shared sponsor presentation: one design across homepage and sponsor page. */
+.sponsor-panel {
+  background: #064e3b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1.5rem;
+  color: #fff;
+  padding: clamp(1.15rem, 4vw, 3rem);
+}
+.sponsor-panel-header { margin-bottom: clamp(1.25rem, 3vw, 2rem); }
+.sponsor-panel-header h1, .sponsor-panel-header h2 {
+  font-weight: 900;
+  font-size: clamp(1.9rem, 4vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+.sponsor-panel-header p { color: #e0f2e9; max-width: 42rem; font-size: 1rem; line-height: 1.6; margin: .85rem 0 0; }
+.sponsor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.sponsor-card { display: flex; flex-direction: column; min-width: 0; text-decoration: none; color: #102d23; background: #fff; border: 1px solid #dce7e1; border-radius: .85rem; overflow: hidden; transition: border-color .18s ease, transform .18s ease; }
+.sponsor-card:hover { border-color: #34d399; transform: translateY(-2px); }
+.sponsor-card:focus-visible, .sponsor-primary-link:focus-visible, .sponsor-secondary-link:focus-visible { outline: 3px solid #34d399; outline-offset: 4px; }
+.sponsor-logo-frame { min-width: 0; min-height: 5rem; height: clamp(6.6rem, 12vw, 9.5rem); display: flex; align-items: center; justify-content: center; padding: .8rem; border-bottom: 1px solid #e8eeeb; }
+.sponsor-logo { width: 100%; height: auto; max-height: 100%; max-width: 16rem; object-fit: contain; display: block; }
+.sponsor-logo--driver { max-width: 13.5rem; }
+.sponsor-logo--round { width: auto; height: 100%; max-width: 100%; }
+.sponsor-card-copy { display: flex; flex: 1; flex-direction: column; padding: .9rem; }
+.sponsor-card h2, .sponsor-card h3 { font-weight: 800; font-size: clamp(.9rem, 1.25vw, 1.13rem); line-height: 1.3; color: #133126; margin: 0; overflow-wrap: anywhere; }
+.sponsor-card p { color: #4b6358; font-size: .83rem; line-height: 1.4; margin: .4rem 0 .8rem; }
+.sponsor-card-link { margin-top: auto; color: #07684d; font-weight: 700; font-size: .78rem; }
+.sponsor-card-link span { margin-left: .25rem; }
+.sponsor-home-actions { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; align-items: center; margin-top: 1.5rem; }
+.sponsor-primary-link { background: #fff; color: #064e3b; border-radius: .55rem; padding: .85rem 1.3rem; display: inline-flex; align-items: center; justify-content: center; gap: .75rem; font-size: .9rem; font-weight: 800; text-decoration: none; min-height: 44px; }
+.sponsor-primary-link:hover { background: #d1fae5; }
+.sponsor-secondary-link { color: #fff; font-weight: 700; font-size: .9rem; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; display: inline-flex; align-items: center; gap: .4rem; }
+.sponsor-partner-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: clamp(1.2rem, 3vw, 2.2rem); border-radius: 1.25rem; background: #062b20; border: 1px solid #244d3d; color: #fff; }
+.sponsor-partner-cta h2 { font-size: 1.5rem; font-weight: 800; margin: 0; }
+.sponsor-partner-cta p { margin: .5rem 0 0; font-size: .95rem; line-height: 1.55; color: #d8e9e2; max-width: 40rem; }
+@media (min-width: 900px) { .sponsor-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } .sponsor-card-copy { padding: 1rem 1.1rem 1.15rem; } }
+@media (max-width: 360px) { .sponsor-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .sponsor-card { transition: none; } .sponsor-card:hover { transform: none; } }
